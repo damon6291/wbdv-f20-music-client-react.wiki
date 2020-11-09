@@ -3,7 +3,9 @@ Welcome to the wbdv-f20-music-client-react wiki!
 Note: Our Navbar is not complete. Please select the Search link on the top right corner for this prototype. 
 
 Heroku: https://wbdv-f20-music.herokuapp.com/Search
+
 Client: https://github.com/damon6291/wbdv-f20-music-client-react
+
 Server: https://github.com/damon6291/wbdv-f20-music-server-express
 
 API: We are using Spotify developer API with one of our teammate's access code.
