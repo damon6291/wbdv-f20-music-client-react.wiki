@@ -1,6 +1,7 @@
 Welcome to the wbdv-f20-music-client-react wiki!
 
-Heroku: https://wbdv-f20-music.herokuapp.com/
+Heroku(client): https://wbdv-f20-music.herokuapp.com/
+Heroku(server): https://wbdv-f20-music-server.herokuapp.com/
 
 Client: https://github.com/damon6291/wbdv-f20-music-client-react
 
